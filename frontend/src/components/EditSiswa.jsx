@@ -37,7 +37,7 @@ const EditSiswa = () => {
     <div className="min-h-screen bg-gray-50 flex items-center justify-center px-4">
       <div className="w-full max-w-md bg-white p-6 rounded-2xl shadow-md">
         <h2 className="text-2xl font-semibold text-gray-700 text-center mb-6">
-          Tambah Siswa
+          Edit Siswa
         </h2>
 
         <form onSubmit={updateSiswa} className="space-y-4">
