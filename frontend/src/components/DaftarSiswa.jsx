@@ -51,7 +51,7 @@ const DaftarSiswa = () => {
           <table className="min-w-full border border-gray-200 text-sm text-left">
             <thead className="bg-green-600 text-white">
               <tr>
-                <th className="py-2 px-3">No</th>
+                <th className="py-2 px-3">Kode Siswa</th>
                 <th className="py-2 px-3">Nama</th>
                 <th className="py-2 px-3">Alamat</th>
                 <th className="py-2 px-3">Tanggal</th>
